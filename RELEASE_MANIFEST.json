@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pc_pcan_model.pth",
+      "run": "pc_pcan",
+      "sha256": "d1e0eb86b71416c0d5b1c6519d1151b534f1a43a9b6a80281b64afc3657e4dbe",
+      "mb": 4.5
+    }
+  ]
+}
