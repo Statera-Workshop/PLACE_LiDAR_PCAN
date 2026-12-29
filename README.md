@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| PCAN | `representation.feature_embedding` | supervised (place identity) | from_scratch, S budget | pass | 0.877 | 1 / 1 |
+| PCAN | `representation.feature_embedding` | supervised (place identity) | from_scratch, S budget | pass | 0.877 | 5 / 5 |
 
 ## Method
 
@@ -29,6 +29,12 @@ Value: recall@1.
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `pc_pcan` | 0.877 | 0.725 | 0.775 | 0.857 -> 0.090 | pass |
+| 778 | `pc_pcan_s778` | 0.888 | 0.725 | 0.775 | 0.799 -> 0.086 | pass |
+| 779 | `pc_pcan_s779` | 0.892 | 0.725 | 0.775 | 0.734 -> 0.089 | pass |
+| 780 | `pc_pcan_s780` | 0.883 | 0.725 | 0.775 | 0.931 -> 0.091 | pass |
+| 781 | `pc_pcan_s781` | 0.903 | 0.725 | 0.775 | 0.836 -> 0.102 | pass |
+
+All 5 finished seeds: mean 0.889, range 0.877 - 0.903 (failed runs included).
 
 ![training loss](curve.png)
 

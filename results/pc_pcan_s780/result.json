@@ -1,0 +1,32 @@
+{
+  "model": "pc_pcan_s780",
+  "group": "PLACE",
+  "stage": "S-train",
+  "metric": "recall_at_1",
+  "value": 0.8833333253860474,
+  "baseline": 0.7250000238418579,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.775
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 03:11:40",
+  "extra": {
+    "database": 600,
+    "data": "KITTI Object, synthetic revisit",
+    "seed": 780,
+    "params": 1120337,
+    "light_reimplementation": true,
+    "recall5": 0.9850000143051147,
+    "simple_reference_recall1": 0.7250000238418579,
+    "train_min": 8.3,
+    "peak_vram_gb": 2.14,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.9313852666020394,
+  "last10_loss": 0.0911748559512198,
+  "steps": 5000,
+  "gpu_h": 0.139,
+  "end": "2026-12-30 03:20:00"
+}
